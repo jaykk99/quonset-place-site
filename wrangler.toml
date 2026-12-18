@@ -4,7 +4,7 @@
 # no build command, output dir ".". That creates
 # quonset-place-site.pages.dev as an ADDITIONAL home; it does not change
 # the current live sites (jaykk99.github.io/quonset-place-site,
-# quonset-place.onrender.com). Static content; the quote form posts to
+# quonset-place-site.pages.dev). Static content; the quote form posts to
 # FormSubmit (third-party), so no database wiring.
 name = "quonset-place-site"
 pages_build_output_dir = "."

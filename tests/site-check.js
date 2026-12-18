@@ -8,7 +8,7 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
-const SITE = 'https://quonset-place.onrender.com';
+const SITE = 'https://quonset-place-site.pages.dev';
 const EXPECTED_EMAIL = 'thequonsetplace@hotmail.com';
 
 const failures = [];
